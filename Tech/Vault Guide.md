@@ -9,7 +9,7 @@ Back to [[00 Tech Index]]
 The rules for this vault. Claude reads the short version in CLAUDE.md at the top of the vault.
 
 ## Where the vault lives
-- One private GitHub repo holds the vault. Each member clones it and opens the folder as an Obsidian vault.
+- One private GitHub repo holds the vault. Each member has it cloned and open as an Obsidian vault.
 - The Obsidian Git plugin commits, pulls and pushes every minute, so everyone sees each other's changes within a minute or two.
 - The game's code is a separate repo (ScrollForMemesRojo). Keep the two apart.
 
@@ -107,7 +107,7 @@ Set these in Obsidian on every member's PC (Settings > Community plugins > Git):
 
 Why: a separate pull that runs while a note has unsaved changes stops with "Your local changes would be overwritten by merge". One combined commit, pull and push each minute avoids that.
 
-Also run `git config core.hooksPath .githooks` once in your clone. It turns on the shared check that refuses files over 1 MB. Git does not sync this setting, so each member runs it.
+Also run `git config core.hooksPath .githooks` once in your copy of the vault. It turns on the shared check that refuses files over 1 MB. Git does not sync this setting, so each member runs it.
 
 Notes merge line by line (`*.md merge=union` in .gitattributes), so two people's edits to one note are both kept instead of stopping the sync.
 

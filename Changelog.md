@@ -10,6 +10,11 @@ Jump to a day: [[Changelog#2026-12-19|2026-12-19]]
 
 # 2026-12-19
 
+## 2026-12-19 – Setup steps assume repos are already cloned
+- What: members already have both repos cloned and their folders linked, so removed the clone and open-folder steps from [[Joining the Vault]] and [[Set Up Your Claude]]; the prompt now works from the existing ScrollForMemes folder.
+- Who asked: Isaiah.
+- Checked: vault check passes; no other note mentions cloning.
+
 ## 2026-12-19 – File and graph colors
 - What: one color per category in the file list (synced CSS snippet `vault-colors`, turned on in appearance.json) and in the graph (color groups, quieter lines, labels always shown, templates and assets hidden). Graph settings are per device, so the shared look is in Assets/tools/graph-preset.json. Colors are listed in [[Vault Guide]]; [[Joining the Vault]] and [[Set Up Your Claude]] say how to apply the graph preset.
 - Who asked: Isaiah.
