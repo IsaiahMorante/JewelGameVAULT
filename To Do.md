@@ -12,4 +12,4 @@ Open work, most important first. Tick an item and add a [[Changelog]] entry when
 - [ ] Each member: set the Obsidian Git settings and run `git config core.hooksPath .githooks` once (see [[Joining the Vault]])
 
 ## Later
-- [ ] Write the first Design notes: game scope, rules, roadmap
+- [ ] Fill in [[Game Concept]] first (pitch, players, pillars), then [[Core Loop]]

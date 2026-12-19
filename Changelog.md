@@ -10,6 +10,12 @@ Jump to a day: [[Changelog#2026-12-19|2026-12-19]]
 
 # 2026-12-19
 
+## 2026-12-19 – Vault ready for game design
+- What: added the Design notes (Game Concept, Core Loop, Mechanics, Economy, UI and Screens, Content List, Roadmap, Design Decisions, Glossary) as empty outlines, plus a [[Design Note Template]]. Nothing is decided yet: each note says so and lists open questions. CLAUDE.md now has a start-of-session routine, design lookups and rules for writing design notes; [[Vault Guide]] has a Design notes section.
+- Who asked: Isaiah.
+- Where: [[00 Design Index]], CLAUDE.md, [[Vault Guide]].
+- Checked: ran Assets/tools/check_vault.js, no problems.
+
 ## 2026-12-19 – Vault remote set to ScrollForMemesVAULT
 - What: the vault's git remote now points at github.com/IsaiahMorante/ScrollForMemesVAULT (it named the old JewelGameVAULT repo; same history). Removed the matching To Do item.
 - Who asked: Isaiah.

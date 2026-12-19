@@ -41,6 +41,12 @@ Add a new category folder only when several notes clearly need one. Give it a "0
    `> - [[Testing and Debug]]: how to test a change and the traps we've hit`
    Claude picks notes by these lines, so keep them accurate when a note changes.
 
+## Design notes
+- Start from [[Game Concept]]. The [[00 Design Index]] lists the rest.
+- A new design note: copy [[Design Note Template]], rename it, and add its line to the index.
+- Front matter `status:` is Draft, Agreed, Built or Out of date. Set `updated:` to the date you change it.
+- Every decision goes in [[Design Decisions]] with its date and why. Unsure things go under "Open questions".
+
 ## Out-of-date notes
 When a note goes out of date but is kept for its history, put this under its Back line, linking to the current note:
 ```
