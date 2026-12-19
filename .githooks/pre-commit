@@ -1,0 +1,23 @@
+#!/bin/sh
+# Refuses a commit that adds or changes a file over 1 MB.
+# Turn it on once per clone: git config core.hooksPath .githooks
+limit=1048576
+list=$(mktemp) || exit 1
+# -z keeps spaces and odd characters safe; tr turns NULs into lines for read.
+# shortcut: a file name containing a newline is skipped, upgrade if that ever matters.
+git diff --cached --name-only --diff-filter=AM -z | tr '\000' '\n' > "$list"
+bad=0
+while IFS= read -r file; do
+  [ -n "$file" ] || continue
+  size=$(git cat-file -s ":$file" 2>/dev/null) || continue
+  if [ "$size" -gt "$limit" ]; then
+    echo "Too big to commit ($((size / 1024)) KB): $file" >&2
+    bad=1
+  fi
+done < "$list"
+rm -f "$list"
+if [ "$bad" -ne 0 ]; then
+  echo "Files over 1 MB are refused. Save it as JPEG or a downscaled PNG (about 1600 px wide), or put it in a git-ignored Assets folder (Audio, Models, Textures, Video, screenshots)." >&2
+  exit 1
+fi
+exit 0

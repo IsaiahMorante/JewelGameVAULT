@@ -1,0 +1,5 @@
+{
+  "format": "[New bug] YYYY-MM-DD HHmmss",
+  "folder": "Bug Reports",
+  "template": "Bug Reports/Templates/Bug Report Template"
+}

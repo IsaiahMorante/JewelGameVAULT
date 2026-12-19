@@ -1,0 +1,18 @@
+---
+tags: [changelog]
+category: "Home"
+---
+# Changelog
+
+Back to [[Home]]
+
+Jump to a day: [[Changelog#2026-12-19|2026-12-19]]
+
+# 2026-12-19
+
+## 2026-12-19 – Vault set up for team work
+- What: added Home, To Do, Bug Reports, Suggestions, CLAUDE.md and this Changelog; Tech, Design and Archive folders with 00 indexes; Assets folders; the /fixbugs Claude skill; .gitattributes, .gitignore and a shared pre-commit check that refuses files over 1 MB; Obsidian settings for links, attachments, templates and the Unique note creator.
+- Moved Welcome and retigtig into Archive/ (nothing linked to them). Stopped syncing per-device files (workspace.json, graph.json, plugin data.json) and removed a stray nested .obsidian/.obsidian folder.
+- Who asked: Isaiah.
+- Where: [[Home]], [[Vault Guide]], [[Bug Reports]], [[Suggestions]], [[Fixing Reported Bugs]], [[Claude Skills]], [[Testing and Debug]].
+- Checked: ran Assets/tools/check_vault.js (no broken links, no missing index lines, no duplicate names); tested the pre-commit check with a 2 MB file.

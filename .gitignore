@@ -1,0 +1,23 @@
+# Per-device Obsidian layout and plugin state (change constantly, would conflict)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/plugins/*/data.json
+.obsidian/cache/
+.trash/
+# Big binaries stay local (GitHub refuses files over 100 MB and the repo gets slow)
+*.mp4
+*.mov
+*.mkv
+*.webm
+# Each big Assets folder keeps only its README in git
+Assets/Audio/*
+Assets/Models/*
+Assets/Textures/*
+Assets/Video/*
+Assets/screenshots/*
+!Assets/*/README.md
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
