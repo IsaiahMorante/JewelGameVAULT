@@ -10,6 +10,11 @@ Jump to a day: [[Changelog#2026-12-19|2026-12-19]]
 
 # 2026-12-19
 
+## 2026-12-19 – Vault remote set to ScrollForMemesVAULT
+- What: the vault's git remote now points at github.com/IsaiahMorante/ScrollForMemesVAULT (it named the old JewelGameVAULT repo; same history). Removed the matching To Do item.
+- Who asked: Isaiah.
+- Checked: fetched the repo, its main was already in our history, and the push went through.
+
 ## 2026-12-19 – Joining the Vault steps
 - What: added [[Joining the Vault]], the one-time setup steps for each member (clone, Obsidian Git settings, size check). Linked from [[Home]], [[00 Tech Index]], [[Vault Guide]] and [[To Do]].
 - Who asked: Isaiah.
