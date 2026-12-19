@@ -43,4 +43,7 @@ It refuses commits with a file over 1 MB, so the repo stays small.
 - Edit any note. Within about a minute the Git status bar shows a sync, and a teammate sees the change after their next sync.
 - Open [[Bug Reports]] and [[Suggestions]]. The tables show, and the colored links open a new note.
 
+## Set up your Claude
+Paste the prompt in [[Set Up Your Claude]] into Claude Code. It clones both repos, turns on the size check, reads the team rules and installs the shared skills.
+
 The everyday rules are in [[Vault Guide]].

@@ -10,6 +10,11 @@ Jump to a day: [[Changelog#2026-12-19|2026-12-19]]
 
 # 2026-12-19
 
+## 2026-12-19 – Set Up Your Claude prompt
+- What: added [[Set Up Your Claude]], a prompt a new member pastes into Claude Code to clone both repos, read the team rules, copy the shared skills and list the manual steps; plus project instructions for a claude.ai Project. Linked from [[Home]], [[00 Tech Index]] and [[Joining the Vault]].
+- Who asked: Isaiah.
+- Checked: ran Assets/tools/check_vault.js, no problems. The prompt itself has not been run by a new member yet.
+
 ## 2026-12-19 – Team rules for Claude, Rojo ports, skills page
 - What: added [[Team Rules for Claude]] (vault notes, one live Rojo port 34872, ask before Blender, approval before UI and SFX) and [[Rojo Ports]] (the rojo-port commands). CLAUDE.md lists the rules. [[Claude Skills]] is now a page to copy skills from, with new /showbranch, /logchange and /vaultcheck skills in .claude/skills.
 - Who asked: Isaiah, so every member's Claude gets the same rules by cloning the vault.

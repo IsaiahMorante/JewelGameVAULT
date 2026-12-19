@@ -15,6 +15,7 @@ This is the shared notes vault for Scroll For Memes, a Roblox game. The team (Is
 - [[Suggestions]]: ideas for things that work but could be better
 - [[Vault Guide]]: the rules for this vault
 - [[Joining the Vault]]: new here? Do these steps once
+- [[Set Up Your Claude]]: a prompt that sets up your Claude from this vault
 
 ## Categories
 - [[00 Tech Index]]: how we work, tools, testing
