@@ -10,6 +10,12 @@ Jump to a day: [[Changelog#2026-12-19|2026-12-19]]
 
 # 2026-12-19
 
+## 2026-12-19 – Team rules for Claude, Rojo ports, skills page
+- What: added [[Team Rules for Claude]] (vault notes, one live Rojo port 34872, ask before Blender, approval before UI and SFX) and [[Rojo Ports]] (the rojo-port commands). CLAUDE.md lists the rules. [[Claude Skills]] is now a page to copy skills from, with new /showbranch, /logchange and /vaultcheck skills in .claude/skills.
+- Who asked: Isaiah, so every member's Claude gets the same rules by cloning the vault.
+- Where: [[00 Tech Index]], CLAUDE.md, .claude/skills/.
+- Checked: ran Assets/tools/check_vault.js, no problems. The rojo-port tool itself is on the game repo branch claude/team-setup and was not run from here.
+
 ## 2026-12-19 – Vault ready for game design
 - What: added the Design notes (Game Concept, Core Loop, Mechanics, Economy, UI and Screens, Content List, Roadmap, Design Decisions, Glossary) as empty outlines, plus a [[Design Note Template]]. Nothing is decided yet: each note says so and lists open questions. CLAUDE.md now has a start-of-session routine, design lookups and rules for writing design notes; [[Vault Guide]] has a Design notes section.
 - Who asked: Isaiah.

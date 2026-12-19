@@ -4,6 +4,12 @@ This is the Obsidian notes vault for Scroll For Memes, a Roblox game. Isaiah and
 
 This vault is Claude's notebook for the project. Keep design, plans, decisions and findings here, not in chat or in the code repo, so the next session can find them.
 
+## Team rules (always)
+- Rojo: Studio stays on port 34872. Never ask anyone to use another port. Show a branch only with `tools\rojo-port live`, then hand back with `live main`. See `Tech/Rojo Ports.md`.
+- Ask the member before connecting to the Blender MCP, every time.
+- Before building any UI design or sound effect, show a mockup, description or sample and wait for explicit approval.
+- Details and reasons: `Tech/Team Rules for Claude.md`. Slash commands: `Tech/Claude Skills.md`.
+
 ## Start of every session
 1. Pull (commit first). Stop if `.git/MERGE_HEAD` exists.
 2. Read `To Do.md` and the newest day in `Changelog.md`.
