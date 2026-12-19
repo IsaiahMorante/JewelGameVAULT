@@ -24,11 +24,11 @@ Set me up to work on Scroll For Memes, a Roblox game, with the team's shared rul
 4. Copy the skills that Tech/Claude Skills.md says to copy for game work (showbranch, logchange) from the vault's .claude/skills/ into ~/.claude/skills/<name>/SKILL.md, so they work in the game repo too. Don't overwrite a skill I already have with a different text without asking.
 5. Save to your memory, in your own words, that for Scroll For Memes: the vault is where all notes, design and decisions go and its CLAUDE.md is read first; Studio's Rojo plugin stays on port 34872 and only tools\rojo-port live changes what it shows; always ask me before connecting to the Blender MCP; and always show me a proposal and wait for my approval before building any UI design or sound effect.
 6. In the game repo, follow its README for the one-time tool setup (rokit install, pesde install, recommended VS Code extensions), and tell me anything I must do by hand.
-7. Finish with a short list: what you did, what failed, and what I still do by hand. Include the Obsidian steps from the vault's Tech/Joining the Vault.md (open the vault folder in Obsidian, trust the Git plugin, and set its sync settings).
+7. In the vault, if .obsidian/graph.json does not exist yet, copy Assets/tools/graph-preset.json to .obsidian/graph.json (it is git-ignored, so this changes nothing shared).
 
-8. In the vault, if .obsidian/graph.json does not exist yet, copy Assets/tools/graph-preset.json to .obsidian/graph.json (it is git-ignored, so this changes nothing shared).
+8. Finish with a short list: what you did, what failed, and what I still do by hand. Include the Obsidian steps from the vault's Tech/Joining the Vault.md (open the vault folder in Obsidian, trust the Git plugin, and set its sync settings).
 
-Apart from step 8, don't change, commit or push anything in either repo during this setup.
+Apart from step 7, don't change, commit or push anything in either repo during this setup.
 ```
 
 ## 2. A claude.ai Project (optional)
