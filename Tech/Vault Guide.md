@@ -71,6 +71,8 @@ Everything that is not a note goes in Assets/. Notes never go there.
 - Keep the Unique note creator core plugin on, with its settings as they are (it makes new bug reports). The Templates folder setting points at Bug Reports/Templates.
 
 ## Git settings, and why
+New members: follow [[Joining the Vault]].
+
 Set these in Obsidian on every member's PC (Settings > Community plugins > Git):
 - Auto commit-and-sync interval: 1 minute
 - Auto pull interval: 0

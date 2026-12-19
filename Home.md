@@ -14,6 +14,7 @@ This is the shared notes vault for Scroll For Memes, a Roblox game. The team (Is
 - [[Bug Reports]]: report a bug, see what is broken
 - [[Suggestions]]: ideas for things that work but could be better
 - [[Vault Guide]]: the rules for this vault
+- [[Joining the Vault]]: new here? Do these steps once
 
 ## Categories
 - [[00 Tech Index]]: how we work, tools, testing
