@@ -12,10 +12,10 @@ The team's Claude slash commands, ready to copy. Each one is a short SKILL.md th
 ## The team's skills
 | Command | What it does | Use it in |
 | --- | --- | --- |
-| /fixbugs [words] [area] [max:N] | Fixes the open bug reports, worst first, by following [[Fixing Reported Bugs]] | Vault |
-| /showbranch <worktree, branch or main> | Shows a branch in Studio on the live port 34872, playtests, hands Studio back to main. Follows [[Rojo Ports]] | Game repo |
-| /logchange [what changed] | Records a finished change: Changelog entry, the affected note, To Do, bug or suggestion | Both |
-| /vaultcheck | Runs the vault check and fixes broken links, missing index lines, front matter and duplicate names | Vault |
+| `/fixbugs [words] [area] [max:N]` | Fixes the open bug reports, worst first, by following [[Fixing Reported Bugs]] | Vault |
+| `/showbranch <worktree, branch or main>` | Shows a branch in Studio on the live port 34872, playtests, hands Studio back to main. Follows [[Rojo Ports]] | Game repo |
+| `/logchange [what changed]` | Records a finished change: Changelog entry, the affected note, To Do, bug or suggestion | Both |
+| `/vaultcheck` | Runs the vault check and fixes broken links, missing index lines, front matter and duplicate names | Vault |
 
 ## How to install
 - **In the vault, Claude Code:** nothing to do. The skills are in `.claude/skills/` and sync to everyone.
