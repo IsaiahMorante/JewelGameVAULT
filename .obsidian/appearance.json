@@ -1,4 +1,7 @@
 {
   "showRibbon": false,
-  "theme": "obsidian"
+  "theme": "obsidian",
+  "enabledCssSnippets": [
+    "vault-colors"
+  ]
 }

@@ -1,0 +1,61 @@
+/* Vault colors: one color per category, matching the graph (Assets/tools/graph-preset.json).
+   Synced and turned on for everyone through .obsidian/appearance.json. */
+
+/* Tech */
+.nav-folder-title[data-path="Tech"] { color: #4C8FDB; font-weight: 600; border-left: 3px solid #4C8FDB; }
+.nav-folder-title[data-path^="Tech/"],
+.nav-file-title[data-path^="Tech/"] { color: color-mix(in srgb, #4C8FDB 75%, var(--text-normal)); }
+.nav-folder-title[data-path="Tech"] .nav-folder-collapse-indicator,
+.nav-folder-title[data-path="Tech"] .collapse-icon { color: #4C8FDB; }
+
+/* Design */
+.nav-folder-title[data-path="Design"] { color: #A274E0; font-weight: 600; border-left: 3px solid #A274E0; }
+.nav-folder-title[data-path^="Design/"],
+.nav-file-title[data-path^="Design/"] { color: color-mix(in srgb, #A274E0 75%, var(--text-normal)); }
+.nav-folder-title[data-path="Design"] .nav-folder-collapse-indicator,
+.nav-folder-title[data-path="Design"] .collapse-icon { color: #A274E0; }
+
+/* Bug Reports */
+.nav-folder-title[data-path="Bug Reports"] { color: #E05D5D; font-weight: 600; border-left: 3px solid #E05D5D; }
+.nav-folder-title[data-path^="Bug Reports/"],
+.nav-file-title[data-path^="Bug Reports/"] { color: color-mix(in srgb, #E05D5D 75%, var(--text-normal)); }
+.nav-folder-title[data-path="Bug Reports"] .nav-folder-collapse-indicator,
+.nav-folder-title[data-path="Bug Reports"] .collapse-icon { color: #E05D5D; }
+
+/* Suggestions */
+.nav-folder-title[data-path="Suggestions"] { color: #E3A33B; font-weight: 600; border-left: 3px solid #E3A33B; }
+.nav-folder-title[data-path^="Suggestions/"],
+.nav-file-title[data-path^="Suggestions/"] { color: color-mix(in srgb, #E3A33B 75%, var(--text-normal)); }
+.nav-folder-title[data-path="Suggestions"] .nav-folder-collapse-indicator,
+.nav-folder-title[data-path="Suggestions"] .collapse-icon { color: #E3A33B; }
+
+/* Archive */
+.nav-folder-title[data-path="Archive"] { color: #8B929C; font-weight: 600; border-left: 3px solid #8B929C; }
+.nav-folder-title[data-path^="Archive/"],
+.nav-file-title[data-path^="Archive/"] { color: color-mix(in srgb, #8B929C 75%, var(--text-normal)); }
+.nav-folder-title[data-path="Archive"] .nav-folder-collapse-indicator,
+.nav-folder-title[data-path="Archive"] .collapse-icon { color: #8B929C; }
+
+/* Assets */
+.nav-folder-title[data-path="Assets"] { color: #36A9A3; font-weight: 600; border-left: 3px solid #36A9A3; }
+.nav-folder-title[data-path^="Assets/"],
+.nav-file-title[data-path^="Assets/"] { color: color-mix(in srgb, #36A9A3 75%, var(--text-normal)); }
+.nav-folder-title[data-path="Assets"] .nav-folder-collapse-indicator,
+.nav-folder-title[data-path="Assets"] .collapse-icon { color: #36A9A3; }
+
+/* Top-level notes: Home, To Do, Changelog, Bug Reports, Suggestions */
+.nav-file-title[data-path="Home.md"],
+.nav-file-title[data-path="To Do.md"],
+.nav-file-title[data-path="Changelog.md"],
+.nav-file-title[data-path="Bug Reports.md"],
+.nav-file-title[data-path="Suggestions.md"],
+.nav-file-title[data-path="CLAUDE.md"] { color: #3FB37F; font-weight: 600; }
+
+/* Graph: quiet lines, readable labels, gray for anything without a group */
+.graph-view.color-fill { color: #9AA0A6; }
+.graph-view.color-fill-focused { color: #FFFFFF; }
+.graph-view.color-fill-unresolved { color: #5F6368; }
+.graph-view.color-line { color: rgba(154, 160, 166, 0.25); }
+.graph-view.color-line-highlight { color: #4C8FDB; }
+.graph-view.color-circle { color: #FFFFFF; }
+.graph-view.color-text { color: #DADCE0; }

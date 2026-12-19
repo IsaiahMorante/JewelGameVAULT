@@ -1,0 +1,65 @@
+{
+  "collapse-filter": true,
+  "search": "-path:Templates -path:Assets",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "file:Home OR file:\"To Do\" OR file:Changelog OR file:\"Bug Reports\" OR file:Suggestions",
+      "color": {
+        "a": 1,
+        "rgb": 4174719
+      }
+    },
+    {
+      "query": "path:\"Tech/\"",
+      "color": {
+        "a": 1,
+        "rgb": 5017563
+      }
+    },
+    {
+      "query": "path:\"Design/\"",
+      "color": {
+        "a": 1,
+        "rgb": 10646752
+      }
+    },
+    {
+      "query": "path:\"Bug Reports/\"",
+      "color": {
+        "a": 1,
+        "rgb": 14703965
+      }
+    },
+    {
+      "query": "path:\"Suggestions/\"",
+      "color": {
+        "a": 1,
+        "rgb": 14918459
+      }
+    },
+    {
+      "query": "path:\"Archive/\"",
+      "color": {
+        "a": 1,
+        "rgb": 9147036
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": -1,
+  "nodeSizeMultiplier": 1.2,
+  "lineSizeMultiplier": 0.6,
+  "collapse-forces": true,
+  "centerStrength": 0.45,
+  "repelStrength": 12,
+  "linkStrength": 1,
+  "linkDistance": 160,
+  "scale": 1,
+  "close": true
+}

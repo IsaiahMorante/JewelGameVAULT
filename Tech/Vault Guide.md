@@ -47,6 +47,23 @@ Add a new category folder only when several notes clearly need one. Give it a "0
 - Front matter `status:` is Draft, Agreed, Built or Out of date. Set `updated:` to the date you change it.
 - Every decision goes in [[Design Decisions]] with its date and why. Unsure things go under "Open questions".
 
+## Colors
+Each category has one color, in the file list and in the graph:
+
+| Category | Color |
+| --- | --- |
+| Top-level notes (Home, To Do, Changelog, Bug Reports, Suggestions) | green #3FB37F |
+| Tech | blue #4C8FDB |
+| Design | purple #A274E0 |
+| Bug Reports | red #E05D5D |
+| Suggestions | amber #E3A33B |
+| Archive | gray #8B929C |
+| Assets | teal #36A9A3 (file list only; the graph hides it) |
+
+- The file list colors come from `.obsidian/snippets/vault-colors.css`, which syncs and is turned on for everyone.
+- Graph settings (`.obsidian/graph.json`) are per device. The shared look is `Assets/tools/graph-preset.json`: copy it over graph.json with Obsidian closed. The graph hides templates, assets and links to notes that don't exist.
+- A new category folder: add its color to the snippet, the preset and this table.
+
 ## Out-of-date notes
 When a note goes out of date but is kept for its history, put this under its Back line, linking to the current note:
 ```

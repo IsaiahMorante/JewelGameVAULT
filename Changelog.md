@@ -10,6 +10,11 @@ Jump to a day: [[Changelog#2026-12-19|2026-12-19]]
 
 # 2026-12-19
 
+## 2026-12-19 – File and graph colors
+- What: one color per category in the file list (synced CSS snippet `vault-colors`, turned on in appearance.json) and in the graph (color groups, quieter lines, labels always shown, templates and assets hidden). Graph settings are per device, so the shared look is in Assets/tools/graph-preset.json. Colors are listed in [[Vault Guide]]; [[Joining the Vault]] and [[Set Up Your Claude]] say how to apply the graph preset.
+- Who asked: Isaiah.
+- Checked: vault check passes. Not yet looked at in Obsidian.
+
 ## 2026-12-19 – Set Up Your Claude prompt
 - What: added [[Set Up Your Claude]], a prompt a new member pastes into Claude Code to clone both repos, read the team rules, copy the shared skills and list the manual steps; plus project instructions for a claude.ai Project. Linked from [[Home]], [[00 Tech Index]] and [[Joining the Vault]].
 - Who asked: Isaiah.

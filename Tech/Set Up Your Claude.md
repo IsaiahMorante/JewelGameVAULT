@@ -26,7 +26,9 @@ Set me up to work on Scroll For Memes, a Roblox game, with the team's shared rul
 6. In the game repo, follow its README for the one-time tool setup (rokit install, pesde install, recommended VS Code extensions), and tell me anything I must do by hand.
 7. Finish with a short list: what you did, what failed, and what I still do by hand. Include the Obsidian steps from the vault's Tech/Joining the Vault.md (open the vault folder in Obsidian, trust the Git plugin, and set its sync settings).
 
-Don't change, commit or push anything in either repo during this setup.
+8. In the vault, if .obsidian/graph.json does not exist yet, copy Assets/tools/graph-preset.json to .obsidian/graph.json (it is git-ignored, so this changes nothing shared).
+
+Apart from step 8, don't change, commit or push anything in either repo during this setup.
 ```
 
 ## 2. A claude.ai Project (optional)

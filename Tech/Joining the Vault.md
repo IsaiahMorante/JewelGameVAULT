@@ -36,7 +36,8 @@ git config core.hooksPath .githooks
 It refuses commits with a file over 1 MB, so the repo stays small.
 
 ## 4. Optional
-- Settings > Appearance > CSS snippets: turn on only if the vault adds snippets. There are none yet.
+- Colors: the file list colors come with the vault (CSS snippet `vault-colors`, turned on for everyone). Check Settings > Appearance > CSS snippets shows it on.
+- Graph colors: graph settings are per device, so copy them once. Close Obsidian, copy `Assets/tools/graph-preset.json` to `.obsidian/graph.json`, and open Obsidian again.
 - Big files (audio, models, textures, video, screenshots) are not synced. Ask the teammate who made them and put them in the matching Assets folder.
 
 ## Check it works
